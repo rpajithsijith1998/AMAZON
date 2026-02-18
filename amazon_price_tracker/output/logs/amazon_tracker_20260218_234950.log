@@ -1,0 +1,27 @@
+2026-02-18 23:49:50,673 | INFO | Starting Amazon Price Tracker Automation...
+2026-02-18 23:49:53,641 | INFO | Opening: https://www.amazon.in
+2026-02-18 23:49:53,641 | INFO | Searching product:  samsung 
+2026-02-18 23:49:58,894 | INFO | Extracting product data...
+2026-02-18 23:50:05,159 | INFO | Saved CSV: output/amazon_products.csv
+2026-02-18 23:50:05,160 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,161 | INFO | {'Title': 'Samsung', 'Price': 7499, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,162 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,162 | INFO | {'Title': 'Samsung', 'Price': 11499, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,162 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,163 | INFO | {'Title': 'Samsung', 'Price': 15499, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,163 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,164 | INFO | {'Title': 'Samsung', 'Price': 27999, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,164 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,164 | INFO | {'Title': 'Samsung', 'Price': 20700, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,164 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,165 | INFO | {'Title': 'Samsung', 'Price': 20999, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,165 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,165 | INFO | {'Title': 'Samsung Galaxy S24 Snapdragon 5G (Onyx Black, 256 GB) (8 GB RAM)', 'Price': 46996, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,166 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,166 | INFO | {'Title': 'Samsung', 'Price': 15999, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,166 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,166 | INFO | {'Title': 'Samsung', 'Price': 19649, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,167 | INFO | 🔥 PRICE DROP ALERT FOUND!
+2026-02-18 23:50:05,167 | INFO | {'Title': 'CEDO', 'Price': 399, 'Rating': '', 'Link': 'N/A'}
+2026-02-18 23:50:05,448 | INFO | Screenshot saved: output/screenshots/results.png
+2026-02-18 23:50:07,881 | INFO | Automation completed and browser closed.
